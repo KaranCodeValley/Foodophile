@@ -7,9 +7,9 @@ const FavoritesPage = () => {
   const [favoriteRecipes, setFavoriteRecipes] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState(null);
-  const apiKey = '0b3ce19451954b7589e63046d6677cff';
+  const apiKey = // Your spoonacular API
   
-  // 43af9c5cd63c4af2ac982289f0e45cf5
+
 
   useEffect(() => {
     const fetchFavoriteRecipes = async () => {
