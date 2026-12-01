@@ -13,7 +13,7 @@ import LocomotiveScroll from 'locomotive-scroll';
 
 const App = () => {
 
-const locomotiveScroll = new LocomotiveScroll();
+new LocomotiveScroll();
 
   return (
     <BrowserRouter>

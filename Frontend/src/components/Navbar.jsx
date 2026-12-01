@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { Link, useNavigate } from "react-router-dom";
 import "boxicons";
 import { useDispatch, useSelector } from 'react-redux';
-import store from '@/redux/store';
 import { setUser } from '@/redux/authSlice';
 import { toast } from 'sonner';
 import axios from 'axios';
